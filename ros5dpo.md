@@ -110,4 +110,9 @@ You should see the robot moving around in rviz
 
 After launching the cambada simulator, run
 
+``sudo -s``
+``roslaunch rtdb2ros rtdb2ros.launch agent_id:=1``
+
+then, in another terminal, run
+
 ``roslaunch ros5dpo_bringup bringup.launch``
