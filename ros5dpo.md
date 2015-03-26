@@ -115,4 +115,4 @@ After launching the cambada simulator, run
 
 then, in another terminal, run
 
-``roslaunch ros5dpo_bringup bringup.launch``
+``roslaunch ros5dpo_bringup bringup.launch agent_id:=1``
