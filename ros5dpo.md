@@ -11,7 +11,7 @@ The need for interfacing ROS with the RTDB is to be able to use the CAMBADA's si
 
 We need the CAMBADA public code. However, some changes had to be made to the original code. To install run:
 
-``git clone https://mriemoliveira@bitbucket.org/mriemoliveira/cambada-pub-miguel.git``
+``git clone https://github.com/miguelriemoliveira/cambada-pub``
 
 Follow the instructions on the README file to confugure and compile.
 
