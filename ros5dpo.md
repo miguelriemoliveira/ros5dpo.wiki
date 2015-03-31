@@ -23,11 +23,11 @@ Download the ros5dpo repository into one of your catkin workspaces (or create a 
 
 ``git clone https://github.com/miguelriemoliveira/ros5dpo``
 
-Edit the CMakeLists.txt, and change line 
+Edit the CMakeLists.txt of the rtdb2ros package, and change line 
 
- set(CAMBADA_DIR "/home/mike/workingcopy/cambada-pub-miguel")
+ set(CAMBADA_DIR "/home/mike/workingcopy/cambada-pub")
 
-By replacing the directory to the path of your cambada-pub-miguel
+By replacing the directory to the path of your cambada-pub
 
 To compile, from your catkin_ws directory, run
 
