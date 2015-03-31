@@ -17,6 +17,14 @@ Follow the instructions on the README file to confugure and compile.
 
 NOTE: although they say its for Ubuntu 14.04, I have tested with 12.04 LTS and it works fine.
 
+You also need to install the following packages:
+
+``sudo apt-get install wmctrl ruby``
+
+And to give execution permissions to the scripts in the bin
+
+``chmod ugo+x /bin/*``
+
 # Installation
 
 Download the ros5dpo repository into one of your catkin workspaces (or create a new one)
