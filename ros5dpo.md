@@ -13,7 +13,13 @@ We need the CAMBADA public code. However, some changes had to be made to the ori
 
 ``git clone https://github.com/miguelriemoliveira/cambada-pub``
 
-Follow the instructions on the README file to confugure and compile.
+Follow the instructions on the README file to configure and compile.
+
+Note: If you are using an old cambada-pub-original folder, compile with:
+
+```
+make all tools csim-exec
+```
 
 NOTE: although they say its for Ubuntu 14.04, I have tested with 12.04 LTS and it works fine.
 
