@@ -23,7 +23,7 @@ You also need to install the following packages:
 
 And to give execution permissions to the scripts in the bin
 
-``chmod ugo+x /bin/*``
+``chmod ugo+x $CAMBADA_DIR$/bin/*``
 
 # Installation
 
