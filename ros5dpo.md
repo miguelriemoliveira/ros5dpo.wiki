@@ -31,6 +31,10 @@ And to give execution permissions to the scripts in the bin
 
 ``chmod ugo+x $CAMBADA_DIR$/bin/*``
 
+```
+sudo ldconfig
+```
+
 # Installation
 
 Download the ros5dpo repository into one of your catkin workspaces (or create a new one)
