@@ -138,3 +138,29 @@ After launching the cambada simulator, run
 then, in another terminal, run
 
 ``roslaunch ros5dpo_bringup bringup.launch agent_id:=1``
+
+# Launch the complete system for robot 1
+
+In the cambada-pub/bin directory, run
+
+``export AGENT=1``
+
+``sudo ./sim``
+
+Close the cambada basestation
+
+# 
+
+``sudo -s``
+
+roslaunch rtdb2ros rtdb2ros.launch agent_id:=1
+
+
+# 
+
+Go to the 5dpo_msl_decision folder and run
+
+``./decision data1
+
+_data1_ because this is the folder containing the configuration files of robot 1
+
