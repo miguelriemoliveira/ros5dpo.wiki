@@ -62,7 +62,11 @@ To launch a CAMBADA agent (e.g., we will use agent number 5)
  
 ``sudo ./simAgents 5``
 
-To run a rtdb2ros node for agent 3, first go to the devel/lib/rtdb2ros directory
+To run a rtdb2ros node for agent 3, first run in a shell
+
+$ roscore
+
+In a second shell,  go to the devel/lib/rtdb2ros directory
 
 ``cd ~/catkin_ws/devel/lib/rtdb2ros``
 
