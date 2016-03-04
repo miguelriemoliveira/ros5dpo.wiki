@@ -133,9 +133,8 @@ You should see the robot moving around in rviz
 After launching the cambada simulator, run
 
 ``sudo -s``
-``roslaunch rtdb2ros rtdb2ros.launch agent_id:=1``
 
-then, in another terminal, run
+then, run
 
 ``roslaunch ros5dpo_bringup bringup.launch agent_id:=1``
 
@@ -149,14 +148,9 @@ In the cambada-pub/bin directory, run
 
 Close the cambada basestation
 
-# 
-
 ``sudo -s``
 
-roslaunch rtdb2ros rtdb2ros.launch agent_id:=1
-
-
-# 
+``roslaunch ros5dpo_bringup bringup.launch agent_id:=1``
 
 Go to the 5dpo_msl_decision folder and run
 
