@@ -154,7 +154,7 @@ Close the cambada basestation
 
 Go to the 5dpo_msl_decision folder and run
 
-``./decision data1
+``./decision data1``
 
 _data1_ because this is the folder containing the configuration files of robot 1
 
