@@ -87,10 +87,6 @@ Then, call the launch file:
 
 ``roslaunch rtdb2ros rtdb2ros.launch agent_id:=3``
 
-You can also specify the ip address where the decision is running:
-
-``roslaunch rtdb2ros rtdb2ros.launch remote_ip_address:=127.0.0.1``
-
 ## Subscribed topics
 
 The node subscribes to topic 
@@ -140,6 +136,10 @@ After launching the cambada simulator, run
 then, run
 
 ``roslaunch ros5dpo_bringup bringup.launch agent_id:=1``
+
+You can also specify the ip address where the decision is running:
+
+``roslaunch rtdb2ros rtdb2ros.launch agent_id:=1 remote_ip_address:=127.0.0.1``
 
 # Launch the complete system for robot 1
 
