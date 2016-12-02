@@ -87,6 +87,9 @@ Then, call the launch file:
 
 ``roslaunch rtdb2ros rtdb2ros.launch agent_id:=3``
 
+You can also specify the ip address where the decision is running:
+
+``roslaunch rtdb2ros rtdb2ros.launch remote_ip_address:=127.0.0.1``
 
 ## Subscribed topics
 
