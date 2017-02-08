@@ -173,6 +173,8 @@ To run the cambada simulator, go to the cambada-pub/bin directory, run
 You can close the CAMBADA's basestation.
 Next, launch the ros system, specifying the ip address of the computer which will be running the 5DPO decision software, e.g.:
 
+``roscore``
+
 ``sudo -s``
 
 ``roslaunch ros5dpo_bringup bringup_all.launch remote_ip_address:=172.16.1.104``
