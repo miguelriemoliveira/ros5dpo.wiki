@@ -165,3 +165,14 @@ Go to the 5dpo_msl_decision folder and run
 
 _data1_ because this is the folder containing the configuration files of robot 1
 
+# Run CAMBADA simulator and 5DPO system in different computers
+To run the cambada simulator, go to the cambada-pub/bin directory, run
+``sudo ./sim``
+You can close the CAMBADA's basestation.
+Next, launch the ros system, specifying the ip address of the computer which will be running the 5DPO decision software, e.g.:
+``sudo -s``
+``roslaunch ros5dpo_bringup bringup_all.launch remote_ip_address:=172.16.1.104``
+
+To run the 5DPO decision system in other computer, go to the decision folder and run
+``./decision data1``
+On windows>Hardware>Configure>UDP make sure that the Flashbus ip address is set to 127.0.0.1 and Windows>Parameters>Config SimTwo IP and port are set to the ip address and port of the machine which is running the simulator, as well as the ip address in the main window bottom right corner
